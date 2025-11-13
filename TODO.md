@@ -1,0 +1,11 @@
+- [x] Create src/About.js component
+- [x] Edit src/App.js to import and render components
+- [x] Edit public/index.html to change title to "Portfolio"
+- [x] Edit src/App.css for portfolio styling
+- [x] Run npm start to test the portfolio
+- [x] Create src/Navigation.js for nav bar
+- [x] Update navigation labels to match sections
+- [x] Separate sections into full height
+- [x] Create src/Home.js component
+- [x] Edit src/App.js to add Home section
+- [x] Edit src/Navigation.js to add Home button

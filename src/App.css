@@ -1,0 +1,101 @@
+.App {
+  width: 100vw;
+  min-height: 100vh;
+  font-family: "Century Gothic", sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+.navigation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  border-bottom: 2px solid #4caf50;
+  z-index: 1000;
+}
+
+.navigation ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.navigation li {
+  margin: 0 20px;
+}
+
+.navigation button {
+  background: none;
+  border: none;
+  color: #4caf50;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 15px 20px;
+  transition: background-color 0.3s;
+}
+
+.navigation button:hover {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.profile {
+  text-align: center;
+  padding: 100px 20px 20px 20px;
+}
+
+.profile h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  background: linear-gradient(45deg, #4caf50, #388e3c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.about,
+.skills,
+.personal-info,
+.home {
+  padding: 20px;
+  border: 2px solid #4caf50;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  max-width: 800px;
+  width: 100%;
+}
+
+.about h2,
+.skills h2,
+.personal-info h2,
+.home h1 {
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.skills ul,
+.personal-info ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.skills li,
+.personal-info li {
+  padding: 5px 0;
+  color: #4caf50;
+}
